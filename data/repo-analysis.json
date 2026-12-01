@@ -294,7 +294,7 @@
       "name": "hrpay-pro",
       "description": "Full-Stack HR and Payroll Management System using Angular 20, ASP.NET Core 10, Entity Framework Core and SQL Server.",
       "url": "https://github.com/MuhammadHussain2004/hrpay-pro",
-      "homepage": "",
+      "homepage": "https://hrpay-pro.vercel.app",
       "topics": [],
       "languages": [
         "C#",
@@ -303,9 +303,9 @@
         "HTML"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-30T11:19:19Z",
+      "pushed_at": "2026-12-01T07:29:07Z",
       "created_at": "2026-11-27T11:17:27Z",
-      "score": 83,
+      "score": 89,
       "full_stack": true,
       "eligible": true,
       "capabilities": [
@@ -315,9 +315,11 @@
         "API layer",
         "authentication/authorization",
         "automated testing",
+        "deployment",
         "separated frontend/backend architecture"
       ],
       "feature_domains": [
+        "catalog/commerce",
         "uploads/imports"
       ],
       "technologies": [
@@ -326,7 +328,7 @@
         "JWT",
         "TypeScript"
       ],
-      "source_file_count": 79,
+      "source_file_count": 80,
       "test_file_count": 1,
       "evidence_files": [
         "frontend/package.json"
